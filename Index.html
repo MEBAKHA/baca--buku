@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeedRite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>WeedRite</h1>
+    <nav>
+      <button onclick="showPage('read')">Read the story 📖</button>
+      <button onclick="showPage('write')">Write the story ✍️</button>
+      <button onclick="showPage('login')">login 🔑</button>
+      <button onclick="logout()" id="logoutButton" style="display:none;">logout</button> 
+    </nav>
+  </header>
+
+  <!---login-->
+<section id="login" class="page" style="display:none">
+  <h2>login</h2>
+  <input type="text" id="usernameInput" placeholder="masukan Username"><br><br>
+  <button onclick="login()">login</button>
+</section>
+
+
+  <!-- Halaman Baca -->
+  <section id="read" class="page">
+    <h2>List Story</h2>
+    <div id="novelList"></div>
+  </section>
+
+  <!-- Halaman Tulis -->
+  <section id="write" class="page" style="display:none;">
+    <h2>Tulis Story Baru</h2>
+    <input type="text" id="titleInput" placeholder="Judul Story"><br><br>
+    <input type="file" id="CoverInput"><br><br>
+    <textarea id="contentInput" placeholder="Tulis isi story di sini..."></textarea><br>
+    <button onclick="saveNovel()">Simpan</button>
+  </section>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
